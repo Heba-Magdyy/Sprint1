@@ -30,8 +30,8 @@ The analysis focuses on:
 - Top 5 Stores by Revenue
 
 ## Key Findings
-- **Product Performance:** Electronics generated the highest revenue, contributing approximately 5.79M EGP out of 16.7M EGP in total revenue (34.7%).
-- **Regional Performance:** Cairo recorded the highest revenue among governorates.
+- **Product Performance:** Electronics generated the highest revenue, contributing approximately 50%.
+- **Regional Performance:** Cairo recorded the highest revenue among governorates, contributing 5.79M EGP out of 16.7M EGP in total revenue 
 - **Monthly Trends:** Revenue increased in September.
 - **Store Performance:** The analysis identified the top five stores by revenue.
 
